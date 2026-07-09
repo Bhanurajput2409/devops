@@ -1,0 +1,10 @@
+!#/bin/bash
+
+<<note
+
+sudo apt-get update
+sudo apt-get install nginx
+
+echo " nginx installed"
+
+
