@@ -8,3 +8,6 @@ def test_me():
 
 def test_final():
     return "final test"
+
+echo " this is a pyhon file"
+
